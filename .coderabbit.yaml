@@ -1,0 +1,10 @@
+# This fork's PRs are sent on to Sn3akyy1/lucid and reviewed there.
+# CodeRabbit stays quiet here: no automatic reviews, summaries or replies.
+reviews:
+  auto_review:
+    enabled: false
+  high_level_summary: false
+  poem: false
+  review_status: false
+chat:
+  auto_reply: false
